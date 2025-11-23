@@ -41,7 +41,10 @@ pnpm exec prettier . --write
 
 ## 5. Add ESLint
 
+Adding the jiti to make ESLint work with TypeScript.
+
 ```sh
+pnpm add -D jiti
 pnpm create @eslint/config@latest
 ```
 
